@@ -1,0 +1,13 @@
+review_id,review,sentiment,label_rationale
+M01,"The seats are comfortable and the interior looks excellent, but the transmission has failed twice. I regret buying the car.",NEGATIVE,Repeated failures outweigh cabin praise.
+M02,"The engine is a little noisy at motorway speeds, but it has been reliable and cheap to run. I would happily buy it again.",POSITIVE,Ownership verdict is positive despite noise.
+M03,"I love the styling and the large screen. Unfortunately, it spends more time in the workshop than on the road, and I want to sell it.",NEGATIVE,Reliability problems dominate the verdict.
+M04,"The boot is smaller than I expected and the paint scratches easily. Still, the car handles beautifully and has been a pleasure to own.",POSITIVE,Overall satisfaction despite two drawbacks.
+M05,"The dealer was friendly and offered a good price, but the brakes vibrate and the fault remains unresolved. I cannot recommend this car.",NEGATIVE,Safety-related complaint and negative recommendation.
+M06,"The ride is firm over rough roads, though the steering is precise and the fuel economy is excellent. Overall, I am very satisfied.",POSITIVE,Clear positive overall assessment.
+M07,"The cabin has quality materials and the sound system is superb. Yet the battery range is consistently far below what I need, so buying it was a mistake.",NEGATIVE,Insufficient range determines overall sentiment.
+M08,"The infotainment menu is confusing and the cup holders are impractical. Apart from those annoyances, it is an excellent commuter car and I recommend it.",POSITIVE,Positive recommendation outweighs usability issues.
+M09,"I appreciate the clever storage and strong acceleration, but the air conditioning stops working every summer. After three repairs, I would avoid this model.",NEGATIVE,Repeated unresolved defect outweighs strengths.
+M10,"I was disappointed by the basic speakers at first, but the car is comfortable, economical and dependable. It has turned out to be a great purchase.",POSITIVE,Initial disappointment gives way to satisfaction.
+M11,"It looks great and feels refined on short drives, but the charging system frequently fails. I wish I had chosen a different vehicle.",NEGATIVE,Charging reliability drives a negative verdict.
+M12,"The exterior design is rather plain and the rear visibility could be better. Nevertheless, it does everything I need reliably, and I am glad I bought it.",POSITIVE,Practical satisfaction outweighs styling and visibility.
